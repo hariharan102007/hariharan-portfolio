@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hariharan Sivakumar — Full-Stack Developer</title>
+  <title>Hariharan Sivakumar — Full-Stack Developer | Software Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link
     href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap"
@@ -1140,6 +1140,25 @@
   }
 }
 
+
+    /* ---- Added sections ---- */
+    .stack-grid { display: grid; gap: .8rem; margin-bottom: 2rem; }
+    .stack-row { display: grid; grid-template-columns: 190px 1fr; gap: 1rem; align-items: center;
+      background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.06); border-radius: 1rem; padding: 1rem 1.25rem; }
+    .stack-row .stack-label { color: var(--accent); font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+    .stack-row .proj-tech { margin-top: 0; }
+    .list-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.2rem; }
+    .list-card { background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.06); border-radius: 1.1rem; padding: 1.5rem; }
+    .list-card h3 { font-size: 1rem; color: var(--white); margin-bottom: .8rem; }
+    .list-card ul { list-style: none; }
+    .list-card li { padding: .6rem 0; border-bottom: 1px solid rgba(255,255,255,.06); color: #c2c7d5; font-size: .92rem; font-weight: 300; line-height: 1.6; }
+    .list-card li:last-child { border-bottom: 0; }
+    .list-card li strong { color: var(--white); font-weight: 600; }
+    .more-row { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .4rem; }
+    .more-note { color: #9aa0b8; font-size: .9rem; margin-top: 1.2rem; font-style: italic; }
+    @media (max-width: 700px) { .stack-row { grid-template-columns: 1fr; } }
+    .hero-badge.resume-badge { text-decoration: none; cursor: pointer; transition: border-color .2s, background .2s, color .2s; }
+    .hero-badge.resume-badge:hover { border-color: rgba(209, 179, 95, .55); background: rgba(209, 179, 95, .12); color: #fff; }
   </style>
 </head>
 
@@ -1148,9 +1167,11 @@
     <span class="logo">Hari<span>.</span></span>
     <ul class="nav-links">
       <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#education">Education</a></li>
+      <li><a href="#achievements">Achievements</a></li>
       <li><a href="#contact" class="nav-cta">Contact Me</a></li>
     </ul>
   </nav>
@@ -1161,13 +1182,14 @@
     <div class="hero-left">
       <div class="hero-hello">&#128075; Hello! I'm</div>
       <h1>Hariharan<br><span class="name">Sivakumar,</span></h1>
-      <p class="hero-role"><strong>Software Engineering Student</strong> &amp; Full-Stack Developer Enthusiast</p>
+      <p class="hero-role"><strong>Full-Stack Developer</strong> &amp; Software Developer</p>
       <div class="hero-info-row">
         <span class="hero-chip"><i class="ti ti-map-pin"></i> Palani, India</span>
         <span class="hero-chip"><i class="ti ti-building-community"></i> Sri Shakthi Institute</span>
         <span class="hero-chip"><i class="ti ti-calendar"></i> Batch 2028</span>
+        <span class="hero-chip"><i class="ti ti-school"></i> CGPA 7.59</span>
       </div>
-      <p>Software engineering student building impactful full-stack software — from healthcare platforms to campus systems — with a videographer's eye for craft.</p>
+      <p>Pre-final-year CSE student building impactful full-stack and game software — from AI-powered civic platforms to campus systems — with a videographer's eye for craft.</p>
       <div class="hero-actions">
         <div class="hero-action-group">
           <a class="btn btn-primary" href="#projects"><i class="ti ti-folder-open"></i> View Projects</a>
@@ -1175,7 +1197,7 @@
         </div>
         <div class="hero-action-group">
           <a class="btn btn-outline" href="#contact"><i class="ti ti-send"></i> Hire Me</a>
-          <div class="hero-badge"><i class="ti ti-star"></i> Open to Internships</div>
+          <a class="hero-badge resume-badge" href="https://drive.google.com/file/d/1Izrs5hidONPw14vjFgY_-tRL3aWjEQiq/view?usp=drivesdk" target="_blank" rel="noopener" title="Open my resume"><i class="ti ti-file-text"></i> View Resume</a>
         </div>
       </div>
     </div>
@@ -1201,18 +1223,72 @@
     <div class="sec-title">Who I Am</div>
     <div class="about-grid">
       <div class="about-text">
-        <p>I'm Hariharan Sivakumar, a Computer Science student at Sri Shakthi Institute of Engineering and Technology,
-          Coimbatore. I'm passionate about building software that solves real problems.</p>
-        <p>Beyond coding, I serve as a Videographer at MediaGuild (Sri Shakthi Institute), blending creativity with
-          technical skills. I participate in hackathons, internship programs, and college events through Skillverse.</p>
-        <p>Completed professional development courses in Full Stack Development, ChatGPT for YouTube, Programming in C,
-          and Professional Networking for Career Growth.</p>
+        <p>Pre-final-year Computer Science and Engineering student at Sri Shakthi Institute of Engineering and Technology,
+          Coimbatore, with a foundation in full-stack web development and game development. Familiar with building web
+          applications using the MERN stack and creating interactive games with Unity.</p>
+        <p>Knowledge of programming, database management, and software development practices, with an interest in learning
+          emerging technologies and building practical software solutions.</p>
+        <p>Beyond coding, I serve as Lead Videographer for college events like KALAM and ONAM at Sri Shakthi Institute,
+          blending creativity with technical skills. I also co-built Skillverse for hackathons, internships, and college events.</p>
+        <div class="more-row">
+          <span class="tech-pill">Problem-solving</span><span class="tech-pill">Leadership</span><span class="tech-pill">Time management</span>
+        </div>
+        <p class="more-note">Interests: Game Development · Full-Stack Development &nbsp;|&nbsp; Languages: Tamil, English</p>
       </div>
       <div class="about-stats">
-        <div class="stat-card"><span class="stat-num">4+</span><span class="stat-lbl">Projects built</span></div>
-        <div class="stat-card"><span class="stat-num">4+</span><span class="stat-lbl">Certifications</span></div>
-        <div class="stat-card"><span class="stat-num">2028</span><span class="stat-lbl">Graduating batch</span></div>
-        <div class="stat-card"><span class="stat-num">2</span><span class="stat-lbl">Affiliations</span></div>
+        <div class="stat-card"><span class="stat-num">6</span><span class="stat-lbl">Projects built</span></div>
+        <div class="stat-card"><span class="stat-num">5</span><span class="stat-lbl">Internships</span></div>
+        <div class="stat-card"><span class="stat-num">3</span><span class="stat-lbl">Publications</span></div>
+        <div class="stat-card"><span class="stat-num">4</span><span class="stat-lbl">Certifications</span></div>
+      </div>
+    </div>
+  </section>
+  <hr class="divider">
+
+  <section id="experience">
+    <div class="sec-label">Experience</div>
+    <div class="sec-title">Internships</div>
+    <p class="sec-sub">Hands-on industry exposure across full-stack, game development, and AI.</p>
+    <div class="edu-list">
+      <div class="edu-card">
+        <div class="edu-icon"><i class="ti ti-briefcase"></i></div>
+        <div>
+          <div class="edu-meta">Nov 2026</div>
+          <h3>Java Full Stack Intern &mdash; Conprg Technologies</h3>
+          <p>Gained hands-on experience in developing responsive web applications, building frontend and integrating databases through full-stack development.</p>
+        </div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-icon"><i class="ti ti-device-gamepad-2"></i></div>
+        <div>
+          <div class="edu-meta">Oct 2026</div>
+          <h3>Game Development Intern &mdash; Growfinix Technology</h3>
+          <p>Assisted in designing, developing, and testing interactive games using Unity and C#, including gameplay mechanics and user interface elements.</p>
+        </div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-icon"><i class="ti ti-code"></i></div>
+        <div>
+          <div class="edu-meta">May 2026</div>
+          <h3>Software Development Intern &mdash; Crystal Consultancy Pvt. Ltd.</h3>
+          <p>Assisted in developing, testing, and maintaining software applications.</p>
+        </div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-icon"><i class="ti ti-sparkles"></i></div>
+        <div>
+          <div class="edu-meta">April 2026</div>
+          <h3>Prompt Engineering Intern &mdash; Future Intern</h3>
+          <p>Designed, tested, and refined prompts for use cases including content generation, video creation, and task automation.</p>
+        </div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-icon"><i class="ti ti-brand-react"></i></div>
+        <div>
+          <div class="edu-meta">March 2026</div>
+          <h3>Full-Stack Development Intern &mdash; Codec Technologies</h3>
+          <p>Gained practical exposure to full-stack development and software development concepts.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -1223,6 +1299,13 @@
     <div class="sec-title">Featured Projects</div>
     <p class="sec-sub">Real-world projects I've built and contributed to.</p>
     <div class="projects-grid">
+      <div class="proj-card">
+        <span class="proj-tag">AI Platform</span>
+        <h3>TenderVisionAI &mdash; AI-Powered Tender Analysis</h3>
+        <p>An AI-based platform that analyzes tender documents, extracts key requirements, deadlines and eligibility criteria, and helps users evaluate and track tender opportunities.</p>
+        <div class="proj-tech"><span class="tech-pill">AI/ML</span><span class="tech-pill">Full Stack</span><span class="tech-pill">Research</span></div>
+        <a class="proj-btn" href="https://github.com/hariharan102007/TenderVisionAi.git" target="_blank"><i class="ti ti-brand-github"></i> View Project</a>
+      </div>
       <div class="proj-card">
         <span class="proj-tag">Smart Complaints</span>
         <h3>Grievance Priority System &mdash; AI-Powered Citizen Complaint Management</h3>
@@ -1249,12 +1332,20 @@
         <a class="proj-btn" href="https://github.com/hariharan102007/Skill-verse.git" target="_blank"><i class="ti ti-brand-github"></i> View Project</a>
       </div>
       <div class="proj-card">
-        <span class=""proj-tag">SMART COMPLAINTS</span>
+        <span class="proj-tag">Smart Complaints</span>
         <h3>Citizen Complaint Management System — AI-Powered Civic Issue Reporting</h3>
         <p>An intelligent citizen complaint management system that allows people to report civic issues such as road damage, water leakage, garbage, and streetlight problems. Citizens can submit complaints with images and GPS location, track their complaint status in real time, and receive updates. Officers can manage, prioritize, and resolve complaints efficiently through a dedicated dashboard.</p>
         <div class="proj-tech"><span class="tech-pill">Android</span><span class="tech-pill">Kotlin</span><span class="tech-pill">GPS & MAPS</span><span
             class="tech-pill">Research</span></div>
             <a class="proj-btn" href="https://github.com/hariharan102007/Citizen-Management-System.git" target="_blank"><i class="ti ti-brand-github"></i> View Project</a>
+      </div>
+
+      <div class="proj-card">
+        <span class="proj-tag">Campus Tech</span>
+        <h3>College Bus Management System</h3>
+        <p>A system for managing college bus routes, schedules, student registrations, and transportation details.</p>
+        <div class="proj-tech"><span class="tech-pill">Full Stack</span><span class="tech-pill">Management</span></div>
+        <a class="proj-btn" href="https://github.com/hariharan102007/CBMS-College-Bus-management-System" target="_blank"><i class="ti ti-brand-github"></i> View Project</a>
       </div>
     </div>
   </section>
@@ -1264,6 +1355,12 @@
     <div class="sec-label">Skills</div>
     <div class="sec-title">What I Work With</div>
     <p class="sec-sub">Technical and soft skills I bring to every project.</p>
+    <div class="stack-grid">
+      <div class="stack-row"><span class="stack-label">Programming</span><div class="proj-tech"><span class="tech-pill">C</span><span class="tech-pill">Java</span><span class="tech-pill">C#</span><span class="tech-pill">JavaScript</span></div></div>
+      <div class="stack-row"><span class="stack-label">Web Development</span><div class="proj-tech"><span class="tech-pill">HTML</span><span class="tech-pill">CSS</span><span class="tech-pill">React</span><span class="tech-pill">Node.js</span><span class="tech-pill">MERN stack</span></div></div>
+      <div class="stack-row"><span class="stack-label">Databases &amp; Tools</span><div class="proj-tech"><span class="tech-pill">MySQL</span><span class="tech-pill">MongoDB</span><span class="tech-pill">GitHub</span><span class="tech-pill">VS Code</span><span class="tech-pill">MS Office</span></div></div>
+      <div class="stack-row"><span class="stack-label">Design &amp; Game Tools</span><div class="proj-tech"><span class="tech-pill">Unity</span><span class="tech-pill">Blender</span><span class="tech-pill">Canva</span><span class="tech-pill">Adobe Premiere Pro</span></div></div>
+    </div>
     <div class="skills-grid">
       <div class="skill-group">
         <h4>Technical</h4>
@@ -1346,29 +1443,97 @@
       <div class="edu-card">
         <div class="edu-icon"><i class="ti ti-building-community"></i></div>
         <div>
-          <div class="edu-meta">September 2024 &ndash; September 2028 &middot; Coimbatore, IN</div>
-          <h3>B.E. / B.Tech &mdash; Sri Shakthi Institute of Engineering and Technology</h3>
-          <p>Pursuing engineering with a focus on software engineering and project design. Active Videographer at
-            MediaGuild. Co-built Skillverse. Completed professional development courses alongside academics.</p>
+          <div class="edu-meta">2024 &ndash; 2028 &middot; Coimbatore, IN</div>
+          <h3>B.E. &ndash; Computer Science and Engineering &mdash; Sri Shakthi Institute of Engineering and Technology</h3>
+          <p>B.E. in Computer Science and Engineering &middot; CGPA: 7.59. Lead Videographer for college events. Co-built Skillverse. Completed professional development courses alongside academics.</p>
         </div>
       </div>
       <div class="edu-card">
         <div class="edu-icon"><i class="ti ti-school"></i></div>
         <div>
-          <div class="edu-meta">April 2024 &middot; Neikarapatty</div>
-          <h3>High School Diploma &mdash; PRG Vellapa Naidu School</h3>
-          <p>Completed high school with a strong academic foundation. Developed early interest in technology and
+          <div class="edu-meta">State Board &middot; 2024 &middot; 65.33%</div>
+          <h3>Higher Secondary Certificate (HSC) &mdash; P.R.G. VN Matriculation Higher Secondary School</h3>
+          <p>Completed higher secondary education with a strong academic foundation. Developed early interest in technology and
             programming.</p>
+        </div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-icon"><i class="ti ti-school"></i></div>
+        <div>
+          <div class="edu-meta">State Board &middot; 2022 &middot; 72%</div>
+          <h3>Secondary School Leaving Certificate (SSLC) &mdash; St. Peter&rsquo;s Matriculation High School</h3>
+          <p>Completed secondary schooling with a foundation in mathematics and science.</p>
         </div>
       </div>
       <div class="edu-card">
         <div class="edu-icon"><i class="ti ti-certificate"></i></div>
         <div>
           <div class="edu-meta">Online Certifications</div>
-          <h3>Professional Development Courses</h3>
-          <p>Full Stack Development 101 &middot; ChatGPT for YouTube Video Creation &middot; Programming in C &middot;
-            Professional Networking for Career Growth.</p>
+          <h3>Certifications</h3>
+          <p>Programming in C (Simplilearn) &middot; ChatGPT for YouTube Video Creation (Simplilearn) &middot; Full Stack Development 101 (Simplilearn) &middot; Professional Networking for Career Growth (HPLife).</p>
         </div>
+      </div>
+    </div>
+  </section>
+  <hr class="divider">
+
+  <section id="publications">
+    <div class="sec-label">Research</div>
+    <div class="sec-title">Publications</div>
+    <p class="sec-sub">Papers published alongside my projects.</p>
+    <div class="edu-list">
+      <div class="edu-card">
+        <div class="edu-icon"><i class="ti ti-file-text"></i></div>
+        <div>
+          <div class="edu-meta">Grade A+ &middot; ISSN 2582-7421</div>
+          <h3>International Journal of Research Publication and Reviews (TenderVision)</h3>
+          <p>Volume 7, Issue 10 &middot; Pages 8455&ndash;8461</p>
+        </div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-icon"><i class="ti ti-file-text"></i></div>
+        <div>
+          <div class="edu-meta">Grade A+ &middot; ISSN 2582-7421</div>
+          <h3>International Journal of Research Publication and Reviews (Skillverse)</h3>
+          <p>Volume 7, Issue 4 &middot; Pages 10806&ndash;10812</p>
+        </div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-icon"><i class="ti ti-file-text"></i></div>
+        <div>
+          <div class="edu-meta">UGC-CARE Approved Group-2 &middot; ISO 7021-2008 certified &middot; ISSN 10123407</div>
+          <h3>Journal of Technology (DonorHub)</h3>
+          <p>Paper ID: JOT-8502 &middot; Volume 13, Issue 12, 2025 &middot; Page 146</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <hr class="divider">
+
+  <section id="achievements">
+    <div class="sec-label">Beyond Code</div>
+    <div class="sec-title">Achievements &amp; Leadership</div>
+    <p class="sec-sub">Awards, workshops, and volunteer roles at college events.</p>
+    <div class="list-grid">
+      <div class="list-card">
+        <h3>Achievements &amp; Workshops</h3>
+        <ul>
+          <li><strong>Best Videographer Award</strong> &mdash; KALAM 2025</li>
+          <li>Astronova 2026, Coimbatore Institute of Technology (CIT) &mdash; Technical Event</li>
+          <li>Astronova 2026, Coimbatore Institute of Technology (CIT) &mdash; Non-Technical Event</li>
+          <li>Nizhalpadavi &mdash; KALAM 2025</li>
+          <li>Photography Workshop &mdash; KALAM, March 13, 2026</li>
+        </ul>
+      </div>
+      <div class="list-card">
+        <h3>Leadership &amp; Volunteer Experience</h3>
+        <ul>
+          <li><strong>VELAN, Sri Shakthi Institute of Engineering and Technology (2025):</strong> Photography</li>
+          <li><strong>KALAM, Sri Shakthi Institute of Engineering and Technology (2025):</strong> Videographer</li>
+          <li><strong>VELAN, Sri Shakthi Institute of Engineering and Technology (2026):</strong> Photography and videography</li>
+          <li><strong>KALAM, Sri Shakthi Institute of Engineering and Technology (2026):</strong> Lead Videographer</li>
+          <li><strong>ONAM, Sri Shakthi Institute of Engineering and Technology (2026):</strong> Lead Videographer</li>
+        </ul>
       </div>
     </div>
   </section>
@@ -1379,14 +1544,14 @@
     <div class="sec-title">Let's Connect</div>
     <div class="contact-wrap">
       <h3>Open to Opportunities &#128640;</h3>
-      <p>I'm actively looking for internships, hackathons, and collaborative projects. Let's build something great
+      <p>I'm actively looking for internships, hackathons, and collaborative projects, and I'm open to relocation across India. Let's build something great
         together!</p>
       <div class="contact-links">
         <a class="contact-link" href="mailto:hariharansivakumar1007@gmail.com"><i class="ti ti-mail"></i> Email Me</a>
         <a class="contact-link" href="tel:+919600622780"><i class="ti ti-phone"></i> +91 96006 22780</a>
-        <a class="contact-link" href="https://www.linkedin.com/in/hariharansivakuma" target="_blank"><i
+        <a class="contact-link" href="https://www.linkedin.com/in/hariharan1007/" target="_blank"><i
             class="ti ti-brand-linkedin"></i> LinkedIn</a>
-        <a class="contact-link" href="https://github.com/hariharan102007"><i class=""></i> GitHub</a>
+        <a class="contact-link" href="https://github.com/hariharan102007" target="_blank"><i class="ti ti-brand-github"></i> GitHub</a>
       </div>
     </div>
   </section>
